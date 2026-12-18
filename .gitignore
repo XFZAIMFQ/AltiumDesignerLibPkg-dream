@@ -1,11 +1,52 @@
-*.make
-*.obj
-*.cbp
+# ========================================
+# Altium Designer - History & Cache
+# ========================================
+History/
+__Previews/
+
+# ========================================
+# Altium Designer - Project Outputs
+# ========================================
+Project Outputs*/
+Project Logs*/
+
+# ========================================
+# Altium Designer - Generated Files
+# ========================================
 *.PrjPcbStructure
+*.PrjPCBStructure
+*.SchDocPreview
+*.PcbDocPreview
+*.PcbDoc.htm
 *.Cam
-*.Zip
+*.make
+*.cbp
+*.obj
 
-# 忽略文件夹下的所有以下文件夹
-**/**/History/
+# ========================================
+# Temporary Files & Logs
+# ========================================
+*.bak
+*.tmp
+*.log
+*.$$$
+.~lock.*
+Status Report.txt
 
-.idea
+# ========================================
+# Archives
+# ========================================
+*.[zZ][iI][pP]
+
+# ========================================
+# IDE
+# ========================================
+.idea/
+.vscode/
+
+# ========================================
+# Operating System
+# ========================================
+Thumbs.db
+Desktop.ini
+.DS_Store
